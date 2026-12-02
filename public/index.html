@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+    </html>
+
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href='https://fonts.googleapis.com/css2?family=Inter:wght@200..900' rel='stylesheet'>
+        <script src="https://kit.fontawesome.com/f6311cd755.js" crossorigin="anonymous"></script>
+        <link rel="stylesheet" type="text/css" href="style.css">
+        <script src="https://unpkg.com/scrollreveal"></script>
+        <title>JobFinder</title>
+    </head>
+    <body>
+        <header>
+            <a href="index.html" class="logo">JobFinder</a>
+            <nav class="nav-links">
+                <a href="submit.html">Submit</a>
+                <a href="jobs.html">Jobs</a>
+                <a href="apply.html">Apply</a>
+                <a href="admin.html">Admin</a>
+            </nav>
+            <div class="hamburger" onclick="toggleMenu()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </header>
+        <main>
+            <section id="mainheader">
+                <h1>JobFinder</h1>
+                <div class="scroll">
+                    <div class="RightToLeft">
+                        <p>Find jobs. Post jobs. Build futures. &nbsp;</p>
+                        <p>Find jobs. Post jobs. Build futures. &nbsp;</p>
+                    </div>
+                </div>
+                <button id="hdrbutton" class="hdrbuttonclass">Get Started</button>
+            </section>
+
+            <section class="foursections">
+                <h2>Find Jobs, Hire Talent, or Connect <span> — All in One Place</span></h2>
+                <div class="cardgrid">
+                    <div class="card">
+                        <span><i class="fa-solid fa-thumbtack"></i></span>
+                        <h4>Explore & Post Opportunities</h4>
+                        <p>
+                            Browse a variety of job listings suited for students, from 
+                            part-time roles to internships. Our platform connects you with 
+                            opportunities that match your skills and interests.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <span><i class="fa-solid fa-magnifying-glass"></i></span>
+                        <h4>Find the Right Fit</h4>
+                        <p>
+                            Easily explore job listings or candidates based on role descriptions 
+                            and requirements. Employers can review applications, while 
+                            students can compare opportunities to discover the best fit 
+                            for their goals.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <span><i class="fa-solid fa-handshake"></i></span>
+                        <h4>Seamless Connections</h4>
+                        <p>
+                            Students can view job details and apply instantly, while employers 
+                            can connect with qualified candidates. Administrators
+                            can oversee postings and facilitate connections for a smooth experience.
+                        </p>
+                    </div>
+                    <div class="card">
+                        <span><i class="fa-solid fa-rocket"></i></span>
+                        <h4>Start your Journey</h4>
+                        <p>
+                            Whether you're a student looking to gain experience, an employer seeking 
+                            top talent, or an administrator managing district jobs, 
+                            JobFinder is your go-to platform for career success.
+                        </p>
+                    </div>
+                </div>
+                </section>
+
+            <section id="gettingstarted" class="gettingstarted">
+                <h2><span>Get Started</span> with JobFinder</h2>
+                <p id="gsheader">Select your role below to start using JobFinder.</p>
+                <div class="role-selection">
+                    <div class="role-card">
+                        <i class="fa-solid fa-user-graduate"></i>
+                        <h3>I’m a Student</h3>
+                        <p>Browse jobs and apply to your dream opportunity</p>
+                    </div>
+                    <div class="role-card">
+                        <i class="fa-solid fa-user-tie"></i>
+                        <h3>I’m an Employer</h3>
+                        <p>Submit a job listing</p>
+                    </div>
+                    <div class="role-card">
+                        <i class="fa-solid fa-id-card"></i>
+                        <h3>I’m an Admin</h3>
+                        <p>Manage job postings</p>
+                    </div>
+                </div>
+                <button id="get-started" disabled>Get Started <i class="fa-solid fa-arrow-right"></i></button>
+            </section>
+        </main>
+
+        <script src="script.js"></script>
+    </body>
+    </html>

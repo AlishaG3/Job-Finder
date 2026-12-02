@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+</html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://fonts.googleapis.com/css2?family=Inter:wght@200..900' rel='stylesheet'>
+    <script src="https://kit.fontawesome.com/f6311cd755.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" type="text/css" href="jobs.css">
+    <title>JobFinder</title>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">JobFinder</a>
+        <nav class="nav-links">
+            <a href="submit.html">Submit</a>
+            <a href="jobs.html" id="jobs">Jobs</a>
+            <a href="apply.html">Apply</a>
+            <a href="admin.html">Admin</a>
+        </nav>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+    <main>
+        <section id="job-listings">
+            <h1>Browse Jobs & Careers</h1>
+            <div id="job-list-container" class="job-list"></div>
+        </section>
+    
+        <section id="job-details-section" style="display: none;">
+            <button class="back-button" onclick="showJobListings()">
+                <i class="fa-solid fa-arrow-left"></i> See all jobs
+            </button>
+            <div class="job-container">
+                <div class="left-section">
+                    <h3 id="company-name"></h3>
+                    <h1 id="job-title"></h1>
+                    <div class="basic-info">
+                        <div class="one-info">
+                            <p><i class="fa-solid fa-location-dot"></i>Location</p>
+                            <span id="location"></span>
+                        </div>
+                        <div class="one-info">
+                            <p><i class="fa-solid fa-business-time"></i>Job Type</p>
+                            <span id="job-type"></span>
+                        </div>
+                        <div class="one-info">
+                            <p><i class="fa-solid fa-circle-dollar-to-slot"></i>Salary</p>
+                            <span id="salary"></span>
+                        </div>
+                        <div class="one-info">
+                            <p><i class="fa-solid fa-building"></i>Work Setting</p>
+                            <span id="work-setting"></span>
+                        </div>
+                    </div>
+                    <div class="detailed-info">
+                        <div class="oned-info">
+                            <h2><strong>Job Description</strong></h2>
+                            <p id="description"></p>
+                        </div>
+                        <div class="oned-info">
+                            <h2><strong>Preferred Skills</strong></h2>
+                            <p id="preferred-skills"></p>
+                        </div>
+                    </div>
+                </div>
+    
+                <div class="right-section">
+                    <h2>Job Details</h2>
+                    <p><strong>Posted On</strong></p>
+                    <span id="posted-date"></span>
+                    <p><strong>Minimum Age Requirement</strong></p>
+                    <span id="min-age-req"></span>
+                    <p><strong>Hours</strong></p>
+                    <span id="hours"></span>
+                    <p><strong>Time Commitment</strong></p>
+                    <p id="commit"><span id="startCommit"></span> to <span id="endCommit"></span></p>
+                    <p><strong>Application Deadline</strong></p>
+                    <span id="deadline"></span>
+                    <p id="skills"></p>
+                    <button class="apply-btn-large" id="apply-button">Apply now</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+
+    <script src="jobs.js"></script>
+</body>
+</html>
+

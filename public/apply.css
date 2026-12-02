@@ -1,0 +1,257 @@
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  color: black;
+  background-color: #ffffff;
+}
+
+header {
+  background-color: #F7F9FD;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+header .logo {
+  font-size: 1.5em;
+  color: #073090;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+header nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: #073090;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  color: #3D5FCC;
+}
+
+#apply {
+  color: #3D5FCC;
+}
+
+#apply:hover {
+  color: #073090;
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  color: #073090;
+  cursor: pointer;
+}
+
+.fa-bars {
+  font-size: 24px;
+}
+
+.application-form {
+  padding: 15px 40px 0 30px;
+}
+
+.application-form h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.application-form p {
+  font-size: 14px;
+  margin-bottom: 25px;
+  color: #454545;
+}
+
+hr.solid {
+  margin-bottom: 25px;
+  background-color: #EFEFEF;
+  height: 1.5px;
+  border: none;
+  width: 100%;
+}
+
+.form-row {
+  display: flex;
+  gap: 60px;
+}
+
+.form-group {
+  flex: 1;
+}
+
+.file-upload {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 2px dashed #ccc;
+  padding: 20px;
+  background: #f9f9f9;
+  cursor: pointer;
+}
+
+.file-upload:hover {
+  border-color: #999;
+}
+
+.file-upload span {
+  color: #666;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.apply-button {
+  font-weight: 500;
+  display: block;
+  margin: 20px auto;
+  width: 50%;
+  padding: 14px;
+  background-color: #000;
+  color: #fff;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.apply-button:hover {
+  background-color: #333;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+form div {
+  margin-bottom: 15px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  margin: 5px 0;
+  border: 1px solid #CBCBCB;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+input:focus, textarea:focus {
+  border-color: #CBCBCB;
+}
+
+#first-name, #last-name {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  margin: 5px 0;
+  border: 1px solid #CBCBCB;
+  border-radius: 5px;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+.name-group {
+  display: flex;
+  flex: 1;
+  gap: 8px;
+  margin-bottom: 0;
+}
+
+.bday {
+  width: 60%;
+}
+
+#main-content {
+  padding: 0px 20px;
+}
+
+.nojob {
+  font-size: 24px;
+  color: #073090;
+  margin-bottom: 10px;
+}
+
+.nojobp {
+  font-size: 14px;
+  color: #454545;
+  margin-bottom: 20px;
+}
+
+.nojoba {
+  color: #3D5FCC;
+  text-decoration: none;
+}
+
+.nojoba:hover {
+  text-decoration: underline;
+}
+
+.postapplication {
+  text-align: center;
+  padding: 100px;
+  padding-bottom: 0px;
+}
+
+.fa-circle-check {
+  color: #0C8A08;
+  font-size: 118px;
+  margin-top: 50px;
+}
+
+.postapplication h2 {
+  color: black;
+  font-size: 38px;
+  font-weight: 800;
+  margin-bottom: -5px;
+  margin-top: 20px;
+}
+
+.postapplication p {
+  color: #AEAEAE;
+  font-size: 16px;
+  margin-bottom: 285px;
+}
+
+.postapplication a {
+  margin-top: 60px;
+  text-decoration: none;
+  color: #3D5FCC;
+  font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+  .nav-links {
+      display: none;
+      flex-direction: column;
+      position: absolute;
+      top: 85px;
+      right: 0;
+      background-color: #F7F9FD;
+      width: 100%;
+      text-align: center;
+      padding: 0px 0;
+      padding-bottom: 18px;
+  }
+
+  .nav-links.active {
+      display: flex;
+  }
+
+  .nav-links a {
+      margin: 18px 0;
+  }
+
+  .hamburger {
+      display: block;
+      margin-top: 0px;
+  }
+}

@@ -1,0 +1,415 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  color: black;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  text-align: center;
+  min-height: 100vh;
+}
+
+header {
+  background-color: #F7F9FD;
+  padding: 30px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header .logo {
+  font-size: 1.5em;
+  color: #073090; 
+  font-weight: bold;
+  text-decoration: none;
+}
+
+header nav a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: #073090;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  color: #3D5FCC;
+}
+
+#admin {
+  color: #3D5FCC;
+}
+
+#admin:hover {
+  color: #073090;
+}
+
+.hamburger {
+  display: none;
+  font-size: 26px;
+  color: #073090;
+  cursor: pointer;
+}
+
+.fa-bars {
+  font-size: 24px;
+}
+
+.fa-lock {
+  margin-top: 170px;
+  font-size: 63px;
+  color: #073090;
+}
+
+
+#title {
+  color: #073090;
+}
+
+p {
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  margin-top: -10px;
+  margin-bottom: 20px;
+  color: #BDBDBD;
+}
+
+#passwordsection {
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+
+
+input[type="password"] {
+  padding: 10px;
+  padding-right: 40px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+}
+
+input[type="password"]:focus {
+  outline: none;
+}
+
+::placeholder {
+  color: #BFBFBF;
+}
+
+.password-container {
+  position: relative;
+}
+
+.password-container i {
+  position: absolute;
+  right: 10px;
+  color: #073090;
+  font-size: 18px;
+}
+
+.password-container i:hover {
+  color: #5273d8;
+}
+
+.password-input {
+  display: inline;
+}
+
+.fa-arrow-right {
+  color: #BDBDBD;
+  font-size: 18px;
+}
+
+#passwordarrow {
+  position: absolute;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  color: #073090;
+  font-size: 18px;
+  margin: 10px;
+  margin-top: 16px;
+}
+
+#error-message {
+  margin-top: 10px;
+}
+
+.app {
+  display: flex;
+  gap: 15px;
+  margin-left: -35px;
+  justify-content: center;
+}
+
+.unapp {
+  display: flex;
+  gap: 15px;
+  margin-left: -70px;
+  justify-content: center;
+}
+
+.actions button {
+  padding: 10px 10px;
+  background-color: #073090;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.actions button:hover {
+  background-color: #3D5FCC;
+}
+
+.actions button:focus {
+  outline: none;
+}
+
+table {
+  width: 80%;
+  margin: 30px auto;
+  border-collapse: collapse;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+th, td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+  word-wrap: break-word;
+}
+
+th {
+  color: black;
+  font-weight: 600;
+}
+
+td {
+  color: #555;
+}
+
+button.view-btn, button.approve-btn, button.delete-btn {
+  padding: 8px 15px;
+  background-color: #073090;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  white-space: nowrap;
+  margin-right: 8px;
+}
+
+button.view-btn {
+  background-color: white;
+  border-color: #073090;
+  border: 1px solid;
+  color: #073090;
+}
+
+button.view-btn:hover {
+  background-color: #073090;
+  border-color: #073090;
+  border: 1px solid;
+  color: white;
+}
+
+button.view-btn:focus, button.approve-btn:focus, button.delete-btn:focus {
+  outline: none;
+}
+
+button.approve-btn {
+  background-color: white;
+  border-color: #50A969;
+  border: 1px solid;
+  color: #50A969;
+}
+
+button.approve-btn:hover {
+  background-color: #50A969;
+  border-color: #50A969;
+  border: 1px solid;
+  color: white;
+}
+
+button.delete-btn {
+  background-color: #FC7964;
+  margin-right: 0;
+}
+
+button.delete-btn:hover {
+  background-color: #ee533c;
+}
+
+.sectiontitle {
+  color: #073090;
+  margin-top: 40px;
+  text-align: center;
+}
+
+.alllistings {
+  color: #073090;
+  margin-top: 50px;
+  margin-bottom: -10px;
+  text-align: center;
+}
+
+.modal { 
+  display: none;
+  position: fixed;
+  z-index: 1;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  overflow: auto;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #888;
+  width: 80%;
+  max-width: 600px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+h2 {
+  color: #073090;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+h3 {
+  color: #3D5FCC;
+  font-size: 20px;
+  border-top: 2px solid #3D5FCC;
+  padding-top: 10px;
+  margin-top: 20px;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.close-btn {
+  font-size: 30px;
+  color: #073090;
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+  position: absolute;
+  top: 10px;
+  right: 20px;
+}
+
+.close-btn:hover,
+.close-btn:focus {
+  color: #3D5FCC;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 85px;
+    right: 0;
+    background-color: #F7F9FD;
+    width: 100%;
+    text-align: center;
+    padding: 0px 0;
+    padding-bottom: 18px;
+  }
+
+  .nav-links.active {
+      display: flex;
+  }
+
+  .nav-links a {
+      margin: 18px 0;
+  }
+
+  .hamburger {
+      display: block;
+      margin-top: 0px;
+  }
+
+  table {
+    width: 95%;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  th, td {
+    padding: 8px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .actions {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+
+  .actions button {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .actions 
+  .actions button {
+    width: 100%;
+    padding: 10px;
+  }
+
+  table {
+    width: 100%;
+    display: block;
+    overflow-x: auto;
+  }
+
+  th, td {
+    padding: 6px;
+    font-size: 12px;
+    text-align: center;
+  }
+
+  button.view-btn, button.approve-btn, button.delete-btn {
+    width: 100%;
+    display: block;
+    margin-bottom: 5px;
+  }
+}
+

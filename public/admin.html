@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+</html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://fonts.googleapis.com/css2?family=Inter:wght@200..900' rel='stylesheet'>
+    <script src="https://kit.fontawesome.com/f6311cd755.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" type="text/css" href="admin.css">
+    <title>JobFinder</title>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">JobFinder</a>
+        <nav class="nav-links">
+            <a href="submit.html">Submit</a>
+            <a href="jobs.html">Jobs</a>
+            <a href="apply.html">Apply</a>
+            <a href="admin.html" id="admin">Admin</a>
+        </nav>
+        <div class="hamburger" onclick="toggleMenu()">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </header>
+    <main>
+        <div id="passwordsection">
+            <i class="fa-solid fa-lock"></i>
+            <h1 id="title">Administrator Panel Access</h1>
+            <p>This content is protected. To view, please enter the secure password to manage job postings. Authorized personnel only.</p>
+            <div class="password-input">
+                <input type="password" id="admin-password" placeholder="Enter Password" onkeydown="handleKeyPress(event)">
+                <button id="passwordarrow" type="submit" onclick="checkPassword()"><i class="fas fa-arrow-right"></i></button>
+            </div>
+            <p id="error-message" style="color: rgb(255, 0, 0); display: none;">Incorrect password. Please try again.</p>
+        </div>
+
+        <div id="admin-content" style="display: none;">
+            <section>
+                <h1 class="sectiontitle">Jobs Awaiting Approval</h1>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Job Title</th>
+                            <th>Employer Name</th>
+                            <th>Submission Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="unapproved-jobs">
+                        
+
+                    </tbody>
+                </table>
+            </section>
+
+            <section>
+                <h1 class="alllistings">All Listings</h1>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Job Title</th>
+                            <th>Employer Name</th>
+                            <th>Submission Date</th>
+                            <th>Status</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="approved-jobs">
+                    </tbody>
+                </table>
+
+                <div id="job-details-modal" class="modal" style="display: none;">
+                    <div class="modal-content">
+                        <span class="close-btn" onclick="closeJobDetails()">&times;</span>
+                        <div id="job-details-container">
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <script src="admin.js"></script>
+</body>
+</html>

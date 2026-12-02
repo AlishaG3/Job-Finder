@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200..900" rel="stylesheet">
+  <script src="https://kit.fontawesome.com/f6311cd755.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" type="text/css" href="apply.css">
+  <title>JobFinder</title>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">JobFinder</a>
+    <nav class="nav-links">
+        <a href="submit.html">Submit</a>
+        <a href="jobs.html">Jobs</a>
+        <a href="apply.html" id="apply">Apply</a>
+        <a href="admin.html">Admin</a>
+    </nav>
+    <div class="hamburger" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+</header>
+  <main>
+    <div id="main-content">
+      <form class="application-form" id="applyForm">
+        <h1>Application for: <span id="job-title">[AUTOFILLED JOB TITLE]</span> by <span id="company-name">[AUTOFILLED EMPLOYER NAME]</span></h1>
+        <p>Please complete the form below to finish applying for the position.</p>
+        <hr class="solid">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="first-name">Full Name *</label>
+            <div class="name-group">
+              <input type="text" id="first-name" placeholder="First Name" required>
+              <input type="text" id="last-name" placeholder="Last Name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="deadline">Birth Date *</label>
+            <div class="bday">
+              <input type="date" id="deadline" required>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" placeholder="email@address.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" placeholder="(000) 000 0000">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="resume">Resume Upload *</label>
+            <div class="file-upload">
+              <input type="file" id="resume" accept=".pdf,.doc,.docx" required>
+              <span>Drag and drop files here</span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="additional-info">Additional Information</label>
+            <textarea id="additional-info" placeholder="Cover letter, why are you interested in this position, etc." rows="18"></textarea>
+          </div>
+        </div>
+
+        <button type="submit" class="apply-button">APPLY</button>
+      </form>
+    </div>
+  </main>
+  <script src="apply.js"></script>
+</body>
+</html>
